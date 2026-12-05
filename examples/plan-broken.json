@@ -1,0 +1,6 @@
+{
+  "routes": [
+    {"vehicle": "VAN-1", "stops": ["A5", "A1", "A2", "A3", "A4", "A6"]},
+    {"vehicle": "VAN-2", "stops": ["A7"]}
+  ]
+}

@@ -1,0 +1,9 @@
+id,name,lat,lon,demand,service,window1_start,window1_end,window2_start,window2_end,required,penalty
+A1,Blue Kettle Cafe,37.2310,-101.4190,4,10,08:00,10:00,,,true,0
+A2,Copper Pot Diner,37.2420,-101.3850,3,12,08:30,11:00,14:00,16:00,true,0
+A3,Lantern Books,37.2150,-101.3560,2,8,09:00,12:00,,,true,0
+A4,North Mill Clinic,37.1800,-101.3700,5,15,10:00,13:00,,,true,0
+A5,Pine Hollow Grocer,37.1650,-101.4250,6,15,07:30,09:30,,,true,0
+A6,Sparrow Print Shop,37.1900,-101.4520,2,5,,,,,true,0
+A7,Riverbend Florist,37.2230,-101.4600,3,10,12:00,15:00,,,true,0
+A8,Hilltop Studio,37.2600,-101.4700,1,10,,,,,false,15

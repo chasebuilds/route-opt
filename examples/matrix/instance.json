@@ -1,0 +1,11 @@
+{
+  "name": "matrix-example",
+  "settings": {"matrix": "matrix.csv"},
+  "depots": [{"id": "D1", "name": "Canal Yard", "lat": 37.2, "lon": -101.4}],
+  "stops": [
+    {"id": "M1", "name": "Ferry Bakery", "lat": 37.21, "lon": -101.41, "demand": 2, "service": 10, "windows": [["08:00", "10:00"]]},
+    {"id": "M2", "name": "Gull Hardware", "lat": 37.22, "lon": -101.38, "demand": 3, "service": 10},
+    {"id": "M3", "name": "Harbor Tailor", "lat": 37.19, "lon": -101.37, "demand": 1, "service": 5, "windows": [["09:00", "11:00"]]}
+  ],
+  "vehicles": [{"id": "T1", "depot": "D1", "capacity": 10, "shift_start": "07:30", "shift_end": "12:00", "cost_km": 0.5, "cost_hour": 20}]
+}

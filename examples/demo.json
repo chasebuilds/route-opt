@@ -1,0 +1,545 @@
+{
+  "name": "demo-mixed-28",
+  "settings": {
+    "speed_kmh": 35.0,
+    "circuity": 1.3
+  },
+  "depots": [
+    {
+      "id": "D1",
+      "name": "North Yard",
+      "lat": 37.2,
+      "lon": -101.339031
+    },
+    {
+      "id": "D2",
+      "name": "South Yard",
+      "lat": 37.2,
+      "lon": -101.460969
+    }
+  ],
+  "stops": [
+    {
+      "id": "S01",
+      "name": "Iris Studio",
+      "lat": 37.176083,
+      "lon": -101.387495,
+      "demand": 1.0,
+      "service": 10.0,
+      "windows": [
+        [
+          "10:45",
+          "13:45"
+        ]
+      ],
+      "required": false,
+      "penalty": 40.0
+    },
+    {
+      "id": "S02",
+      "name": "Quartz Market",
+      "lat": 37.236109,
+      "lon": -101.478485,
+      "demand": 1.0,
+      "service": 10.0,
+      "windows": [
+        [
+          "09:45",
+          "12:45"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S03",
+      "name": "Prairie Hardware",
+      "lat": 37.136593,
+      "lon": -101.375302,
+      "demand": 3.0,
+      "service": 15.0,
+      "windows": [
+        [
+          "07:30",
+          "10:30"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S04",
+      "name": "Kestrel Clinic",
+      "lat": 37.223475,
+      "lon": -101.340429,
+      "demand": 2.0,
+      "service": 10.0,
+      "windows": [
+        [
+          "08:00",
+          "11:00"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S05",
+      "name": "Willow Depot",
+      "lat": 37.183878,
+      "lon": -101.394997,
+      "demand": 5.0,
+      "service": 8.0,
+      "windows": [
+        [
+          "09:15",
+          "13:15"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S06",
+      "name": "Yarrow Clinic",
+      "lat": 37.164708,
+      "lon": -101.289101,
+      "demand": 1.0,
+      "service": 10.0,
+      "windows": [
+        [
+          "07:15",
+          "10:15"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S07",
+      "name": "Granite Depot",
+      "lat": 37.175654,
+      "lon": -101.396412,
+      "demand": 2.0,
+      "service": 15.0,
+      "windows": [
+        [
+          "08:15",
+          "12:15"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S08",
+      "name": "Quartz Workshop",
+      "lat": 37.179465,
+      "lon": -101.275336,
+      "demand": 6.0,
+      "service": 12.0,
+      "windows": [
+        [
+          "09:00",
+          "14:00"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S09",
+      "name": "Amber Garage",
+      "lat": 37.14341,
+      "lon": -101.433516,
+      "demand": 5.0,
+      "service": 10.0,
+      "windows": [
+        [
+          "08:00",
+          "13:00"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S10",
+      "name": "Granite Florist",
+      "lat": 37.286658,
+      "lon": -101.333608,
+      "demand": 6.0,
+      "service": 8.0,
+      "windows": [
+        [
+          "11:45",
+          "15:45"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S11",
+      "name": "Amber School",
+      "lat": 37.175256,
+      "lon": -101.390009,
+      "demand": 1.0,
+      "service": 5.0,
+      "windows": [
+        [
+          "10:00",
+          "15:00"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S12",
+      "name": "Prairie Kiosk",
+      "lat": 37.19306,
+      "lon": -101.488574,
+      "demand": 1.0,
+      "service": 12.0,
+      "windows": [
+        [
+          "09:30",
+          "14:30"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S13",
+      "name": "Kestrel Library",
+      "lat": 37.13925,
+      "lon": -101.38033,
+      "demand": 3.0,
+      "service": 5.0,
+      "windows": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ],
+      "required": false,
+      "penalty": 60.0
+    },
+    {
+      "id": "S14",
+      "name": "Linden Pharmacy",
+      "lat": 37.224449,
+      "lon": -101.427389,
+      "demand": 3.0,
+      "service": 15.0,
+      "windows": [
+        [
+          "08:15",
+          "12:15"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S15",
+      "name": "Linden Depot",
+      "lat": 37.132302,
+      "lon": -101.382384,
+      "demand": 3.0,
+      "service": 8.0,
+      "windows": [
+        [
+          "09:15",
+          "12:15"
+        ],
+        [
+          "13:30",
+          "16:30"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S16",
+      "name": "Violet Florist",
+      "lat": 37.21265,
+      "lon": -101.408927,
+      "demand": 2.0,
+      "service": 15.0,
+      "windows": [
+        [
+          "07:45",
+          "10:45"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S17",
+      "name": "Linden Library",
+      "lat": 37.200789,
+      "lon": -101.400965,
+      "demand": 5.0,
+      "service": 5.0,
+      "windows": [
+        [
+          "07:15",
+          "11:15"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S18",
+      "name": "Thistle Studio",
+      "lat": 37.182246,
+      "lon": -101.360317,
+      "demand": 5.0,
+      "service": 15.0,
+      "windows": [
+        [
+          "11:00",
+          "14:00"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S19",
+      "name": "Yarrow Garage",
+      "lat": 37.14653,
+      "lon": -101.428396,
+      "demand": 4.0,
+      "service": 10.0,
+      "windows": [
+        [
+          "10:45",
+          "15:45"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S20",
+      "name": "Amber Tailor",
+      "lat": 37.213691,
+      "lon": -101.332329,
+      "demand": 6.0,
+      "service": 8.0,
+      "windows": [
+        [
+          "11:45",
+          "14:45"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S21",
+      "name": "Linden School",
+      "lat": 37.151759,
+      "lon": -101.434147,
+      "demand": 4.0,
+      "service": 15.0,
+      "windows": [
+        [
+          "12:15",
+          "15:15"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S22",
+      "name": "Dune Hardware",
+      "lat": 37.162952,
+      "lon": -101.325249,
+      "demand": 1.0,
+      "service": 15.0,
+      "windows": [
+        [
+          "09:45",
+          "14:45"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S23",
+      "name": "Granite Library",
+      "lat": 37.141367,
+      "lon": -101.382534,
+      "demand": 1.0,
+      "service": 5.0,
+      "windows": [
+        [
+          "10:45",
+          "13:45"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S24",
+      "name": "Umber Workshop",
+      "lat": 37.202621,
+      "lon": -101.497153,
+      "demand": 4.0,
+      "service": 15.0,
+      "windows": [
+        [
+          "10:45",
+          "13:45"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S25",
+      "name": "Kestrel School",
+      "lat": 37.136985,
+      "lon": -101.368214,
+      "demand": 4.0,
+      "service": 10.0,
+      "windows": [
+        [
+          "09:45",
+          "12:45"
+        ],
+        [
+          "15:15",
+          "16:30"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S26",
+      "name": "Russet School",
+      "lat": 37.240486,
+      "lon": -101.500248,
+      "demand": 1.0,
+      "service": 15.0,
+      "windows": [
+        [
+          "11:30",
+          "14:30"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S27",
+      "name": "Granite Quarry Office",
+      "lat": 37.164027,
+      "lon": -101.366129,
+      "demand": 40.0,
+      "service": 20,
+      "windows": [
+        [
+          "10:00",
+          "14:00"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    },
+    {
+      "id": "S28",
+      "name": "Far Ridge Farm Stand",
+      "lat": 37.280939,
+      "lon": -101.569357,
+      "demand": 2,
+      "service": 10,
+      "windows": [
+        [
+          "07:00",
+          "07:20"
+        ]
+      ],
+      "required": true,
+      "penalty": 0.0
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "V1",
+      "depot": "D1",
+      "capacity": 25.0,
+      "shift_start": "07:00",
+      "shift_end": "17:00",
+      "cost_km": 0.55,
+      "cost_hour": 24.0,
+      "fixed_cost": 35.0,
+      "max_duration": 540.0,
+      "break": {
+        "duration": 30.0,
+        "earliest": "11:30",
+        "latest": "13:30"
+      }
+    },
+    {
+      "id": "V2",
+      "depot": "D2",
+      "capacity": 25.0,
+      "shift_start": "07:00",
+      "shift_end": "17:00",
+      "cost_km": 0.55,
+      "cost_hour": 24.0,
+      "fixed_cost": 35.0,
+      "max_duration": 540.0,
+      "break": {
+        "duration": 30.0,
+        "earliest": "11:30",
+        "latest": "13:30"
+      }
+    },
+    {
+      "id": "V3",
+      "depot": "D1",
+      "capacity": 25.0,
+      "shift_start": "07:00",
+      "shift_end": "17:00",
+      "cost_km": 0.55,
+      "cost_hour": 24.0,
+      "fixed_cost": 35.0,
+      "max_duration": 540.0,
+      "break": {
+        "duration": 30.0,
+        "earliest": "11:30",
+        "latest": "13:30"
+      }
+    },
+    {
+      "id": "V4",
+      "depot": "D2",
+      "capacity": 25.0,
+      "shift_start": "07:00",
+      "shift_end": "17:00",
+      "cost_km": 0.55,
+      "cost_hour": 24.0,
+      "fixed_cost": 35.0,
+      "max_duration": 540.0,
+      "break": {
+        "duration": 30.0,
+        "earliest": "11:30",
+        "latest": "13:30"
+      }
+    }
+  ]
+}

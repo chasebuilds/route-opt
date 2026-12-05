@@ -1,0 +1,3 @@
+id,depot,capacity,shift_start,shift_end,max_duration,break_duration,break_earliest,break_latest,cost_km,cost_hour,fixed_cost
+VAN-1,D1,14,07:00,15:30,480,30,11:30,13:00,0.6,25,40
+VAN-2,D1,14,07:00,15:30,480,30,11:30,13:00,0.6,25,40
