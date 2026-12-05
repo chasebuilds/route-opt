@@ -163,6 +163,7 @@ Tests cover haversine against hand values, savings on hand-built instances, feas
 
 - [geo-route](https://github.com/chasebuilds/geo-route): single-business delivery route planner
 - [sched-solve](https://github.com/chasebuilds/sched-solve): staff shift scheduler for small shops
+- [deliv-sched](https://github.com/chasebuilds/deliv-sched): dock door and delivery appointment scheduler
 
 ## License
 
