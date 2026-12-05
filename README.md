@@ -159,6 +159,11 @@ Tests cover haversine against hand values, savings on hand-built instances, feas
 - SINTEF, "Solomon benchmark" page for the VRPTW, https://www.sintef.no/projectweb/top/vrptw/solomon-benchmark/ (read 2026-12-05). Used only for two facts stated above: the results reported there use a hierarchical objective (fewest vehicles first, then total distance) and Euclidean distances. No instance data was downloaded.
 - PyPI JSON API, https://pypi.org/pypi/route-opt/json (checked 2026-12-05, returned 404).
 
+## Related projects
+
+- [geo-route](https://github.com/chasebuilds/geo-route): single-business delivery route planner
+- [sched-solve](https://github.com/chasebuilds/sched-solve): staff shift scheduler for small shops
+
 ## License
 
 MIT, see `LICENSE`. Copyright 2026 chasebuilds.
